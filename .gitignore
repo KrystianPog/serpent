@@ -1,5 +1,11 @@
-.venv
-.vscode
-__pycache__
-.pytest_cache
-.ipynb_checkpoints
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors
+.vscode/
+
+# Local highscores (created automatically on the first game)
+highscores.json

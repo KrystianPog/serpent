@@ -93,7 +93,7 @@ clock = pygame.time.Clock()
 
 # ----- paths -----
 BASE = os.path.dirname(os.path.abspath(__file__))
-SCORES_FILE = os.path.join(BASE, "wyniki.json")
+SCORES_FILE = os.path.join(BASE, "highscores.json")
 
 
 def asset(folder, name):
@@ -108,7 +108,7 @@ def asset(folder, name):
 
 
 def load_image(name):
-    return pygame.image.load(asset("assets", name)).convert_alpha()
+    return pygame.image.load(asset("assets/images", name)).convert_alpha()
 
 
 def load_sound(name):
@@ -144,7 +144,7 @@ IMAGES = {
 CRUNCH_SOUND = load_sound("crunch.wav")
 GAME_OVER_SOUND = load_sound("game_over.wav")
 try:
-    MUSIC_PATH = asset("sounds", "Snowland Loop.wav")
+    MUSIC_PATH = asset("assets/sounds", "Snowland Loop.wav")
 except FileNotFoundError:
     MUSIC_PATH = None
 
