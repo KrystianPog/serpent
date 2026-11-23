@@ -108,14 +108,14 @@ def asset(folder, name):
 
 
 def load_image(name):
-    return pygame.image.load(asset("Grafiki", name)).convert_alpha()
+    return pygame.image.load(asset("assets", name)).convert_alpha()
 
 
 def load_sound(name):
     if not AUDIO:
         return None
     try:
-        return pygame.mixer.Sound(asset("Dźwięki", name))
+        return pygame.mixer.Sound(asset("sounds", name))
     except (FileNotFoundError, pygame.error):
         return None
 
@@ -144,7 +144,7 @@ IMAGES = {
 CRUNCH_SOUND = load_sound("crunch.wav")
 GAME_OVER_SOUND = load_sound("game_over.wav")
 try:
-    MUSIC_PATH = asset("Dźwięki", "Snowland Loop.wav")
+    MUSIC_PATH = asset("sounds", "Snowland Loop.wav")
 except FileNotFoundError:
     MUSIC_PATH = None
 
