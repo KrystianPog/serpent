@@ -70,7 +70,7 @@ serpent/
     assets/
         images/            # snake and apple sprites
         sounds/            # music and sound effects
-    docs/gifs/              # gameplay GIFs used in this README
+    docs/gifs/             # gameplay GIFs used in this README
     src/serpent/
         __main__.py        # python -m serpent
         settings.py        # constants, game modes, obstacle layout, paths
