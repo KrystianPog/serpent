@@ -51,7 +51,7 @@ Pick a mode from the start menu. Each mode keeps its own top 3 highscores.
 Requires Python 3.9 or newer.
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/KrystianPog/serpent
 cd serpent
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -65,20 +65,19 @@ Alternatively, run it as a module from inside the `src` folder: `python -m serpe
 
 ```
 serpent/
-├── main.py                # entry point: python main.py
-├── requirements.txt
-├── assets/
-│   ├── images/            # snake and apple sprites
-│   └── sounds/            # music and sound effects
-├── docs/
-│   └── gifs/              # gameplay GIFs used in this README
-└── src/serpent/
-    ├── __main__.py        # python -m serpent
-    ├── settings.py        # constants, game modes, obstacle layout, paths
-    ├── assets.py          # loading images and sounds
-    ├── snake.py           # Snake class, grid helpers, fruit spawning
-    ├── highscores.py      # reading and writing highscores.json
-    └── game.py            # game state machine, drawing, main loop
+    main.py                # entry point: python main.py
+    requirements.txt
+    assets/
+        images/            # snake and apple sprites
+        sounds/            # music and sound effects
+    docs/gifs/              # gameplay GIFs used in this README
+    src/serpent/
+        __main__.py        # python -m serpent
+        settings.py        # constants, game modes, obstacle layout, paths
+        assets.py          # loading images and sounds
+        snake.py           # Snake class, grid helpers, fruit spawning
+        highscores.py      # reading and writing highscores.json
+        game.py            # game state machine, drawing, main loop
 ```
 
 ## Highscores
